@@ -1,3 +1,5 @@
+"use client";
+
 import React, { useEffect, useMemo, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Shield, Lock, Network, Brain, ChevronRight, Activity, Database, Eye, Cpu, Globe, Sparkles, Github, Mail, Menu, X, ArrowUpRight, CheckCircle2 } from "lucide-react";
